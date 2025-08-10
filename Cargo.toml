@@ -1,0 +1,19 @@
+[package]
+name = "gameoflife"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+clap = { version = "4.0", features = ["derive"] }
+crossterm = "0.27"
+rand = "0.8"
+eframe = "0.24"
+egui = "0.24"
+
+[[bin]]
+name = "gameoflife"
+path = "src/main.rs"
+
+[[bin]]
+name = "gameoflife-gui"
+path = "src/gui.rs"
